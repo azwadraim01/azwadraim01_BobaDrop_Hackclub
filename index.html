@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        max-width: 900px;
+        margin: auto;
+      }
+
+      section {
+        border: 2px solid green;
+        padding: 15px;
+        margin: 15px 0;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header><h1>Do you Like Bronx Science?</h1></header>
+
+    <main>
+      <h2>Leave us a review!</h2>
+
+      <!-- ONE MAIN FORM STARTS HERE -->
+      <form>
+
+        <section>
+          <h3>Tell us a bit about yourself!</h3>
+
+          <div>
+            <label for="Name">Name:</label>
+            <input type="text" placeholder="John Wick" id="Name" required />
+          </div>
+
+          <div>
+            <label for="year">Graduation Year:</label>
+            <input
+              type="number"
+              placeholder="2027"
+              id="year"
+              min="1938"
+              max="2030"
+              required
+            />
+          </div>
+        </section>
+
+        <section>
+          <h3>Now lets talk about the school.</h3>
+
+          <div>
+            <h4>What's your favorite subject?</h4>
+
+            <input type="checkbox" id="math" name="subjects" />
+            <label for="math">Math</label>
+
+            <input type="checkbox" id="science" name="subjects" />
+            <label for="science">Science</label>
+
+            <input type="checkbox" id="history" name="subjects" />
+            <label for="history">History</label>
+
+            <input type="checkbox" id="english" name="subjects" />
+            <label for="english">English</label>
+
+            <input type="checkbox" id="gym" name="subjects" />
+            <label for="gym">Gym</label>
+
+            <div>
+              <input type="checkbox" id="arts" name="subjects" />
+              <label for="arts">Art/Music</label>
+
+              <input type="checkbox" id="research" name="subjects" />
+              <label for="research">Research</label>
+
+              <input type="checkbox" id="engineering" name="subjects" />
+              <label for="engineering">Engineering</label>
+            </div>
+
+            <div>
+              <label for="extras">Specifics:</label>
+              <input type="text" id="extras" name="subjects" />
+            </div>
+          </div>
+
+          <h4>What subject do you think you did the most well in?</h4>
+
+          <div>
+            <label for="best">Specify:</label>
+            <input
+              type="text"
+              id="specify"
+              name="subjects"
+              placeholder="AP Calc BC"
+            />
+          </div>
+
+          <div>
+            <label for="prefernottosay">Prefer Not To Say</label>
+            <input
+              type="checkbox"
+              id="prefernottosay"
+              name="subjects"
+            />
+          </div>
+
+          <h4>Lets Talk Extra Cirriculars!</h4>
+
+          <div>
+            <p>What EC's did you partake in?</p>
+
+            <label for="robotics">Robotics</label>
+            <input type="checkbox" id="robotics" name="ec" />
+
+            <label for="speech">Speech and Debate</label>
+            <input type="checkbox" id="speech" name="ec" />
+
+            <label for="mun">Model UN</label>
+            <input type="checkbox" id="mun" name="ec" />
+
+            <div>
+              <label for="scioly">Science Olympiad</label>
+              <input type="checkbox" id="scioly" name="ec" />
+
+              <label for="mtrial">Mock Trial</label>
+              <input type="checkbox" id="mtrial" name="ec" />
+            </div>
+
+            <div>
+              <label for="clubs">Club(s):</label>
+              <input type="text" id="clubs" name="ec" />
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h3>
+            Is There Any Last Bit of Feedback You Would Like to Provide?
+          </h3>
+
+          <label for="feedback">Feedback:</label>
+          <input
+            type="text"
+            id="feedback"
+            name="feedback"
+          />
+        </section>
+
+        <!-- SUBMIT BUTTON IS NOW INSIDE THE MAIN FORM -->
+        <button type="submit">
+          Submit Survey
+        </button>
+
+      </form>
+      <!-- MAIN FORM ENDS HERE -->
+
+    </main>
+
+    <footer>
+      <img
+        src="https://th.bing.com/th/id/OIP.Hgf94ZMFrpmgJxpY82voIAAAAA?w=141&h=150&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3"
+        alt="Bronx High School Of Science Logo"
+      />
+    </footer>
+
+  </body>
+</html>
